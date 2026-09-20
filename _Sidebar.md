@@ -13,6 +13,7 @@
   * [[Local Search|Local Search]]
 * Create Data Records
   * [[Global Add|Global Add]]
+  * [[Item Add|Add]]
   * [[Fast Add|Fast Add]]
 * Editing Data Records  
   * [[Editing Item|Editing Item]]
