@@ -1,5 +1,5 @@
 * [[Home]]
-* Kategorie 1
+* Installation
   * [[Thema A|Seite-A]]
   * [[Thema B|Seite-B]]
 * Kategorie 2
