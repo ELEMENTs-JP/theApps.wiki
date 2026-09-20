@@ -8,5 +8,5 @@
   * [[Global Search|Search]]
   * [[Local Search|Local Search]]
 * Create Data Records
-  *[[Global Add|Global Add]]
-  *[[Fast Add|Fast Add]]
+  * [[Global Add|Global Add]]
+  * [[Fast Add|Fast Add]]
