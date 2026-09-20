@@ -9,4 +9,9 @@ You can view your personal calendar (personalized view) in a monthly, weekly, or
 # Day View
 <img width="1411" alt="image" src="https://github.com/user-attachments/assets/be90a5b0-9ae5-4093-9790-24ac234ec839" />
 
+## Day View Linking
+If you link to another record on the Edit page of a record, and that record includes a date, you can go directly to your personal calendar to check whether you have another appointment on that day.
+<img width="858" height="204" alt="image" src="https://github.com/user-attachments/assets/4eaafa75-a9fe-430e-9472-5d081905d376" />
+
+
 
