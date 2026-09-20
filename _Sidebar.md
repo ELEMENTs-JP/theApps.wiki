@@ -6,6 +6,7 @@
   * [[Apps|Apps]]
   * [[Navigation|Navigation]]
   * [[Personal Organizer|Bar]]
+  * [[Home|Home]]
 * Suche
   * [[Global Search|Search]]
   * [[Local Search|Local Search]]
