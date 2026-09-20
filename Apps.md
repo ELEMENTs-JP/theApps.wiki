@@ -12,5 +12,5 @@ You can then define applications yourself using the built-in “Farm” app. An 
 
 A “custom app” that you create yourself essentially consists of the app itself, which has various properties. These properties include ItemTypes, which in turn contain columns (of various types). An app can also contain pages and boards.
 
-<img width="1407" height="994" alt="image" src="https://github.com/user-attachments/assets/4c4f0bb3-fe9c-42a9-9827-0428476e3e9a" />
+<img width="1407" alt="image" src="https://github.com/user-attachments/assets/4c4f0bb3-fe9c-42a9-9827-0428476e3e9a" />
 
