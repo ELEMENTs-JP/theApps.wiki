@@ -1,0 +1,1 @@
+At the bottom right, you'll find a semi-transparent display of icons. These are personalized lists that represent your personal organizer. Behind this organizer are lists—such as tasks, notes, pictures, files, audio, video, etc.—that are intended for your personal use. 
