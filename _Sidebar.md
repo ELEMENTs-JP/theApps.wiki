@@ -10,3 +10,6 @@
 * Create Data Records
   * [[Global Add|Global Add]]
   * [[Fast Add|Fast Add]]
+* Editing Data Records  
+  * [[Editing Item|Editing Item]]
+  * [[Linking Data|Linking Data]]
