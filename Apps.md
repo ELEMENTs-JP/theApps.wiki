@@ -6,4 +6,4 @@ You can enable predefined apps through the settings.
 
 You can then define applications yourself using the built-in “Farm” app. An application currently consists of the application itself, ItemTypes (content types), fields, pages, and boards.
 
-<img width="1651" height="949" alt="image" src="https://github.com/user-attachments/assets/78acde9b-db36-4704-b946-d48eff9c6364" />
+<img width="1651" alt="image" src="https://github.com/user-attachments/assets/78acde9b-db36-4704-b946-d48eff9c6364" />
