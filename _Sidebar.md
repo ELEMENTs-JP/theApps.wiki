@@ -6,7 +6,7 @@
   * [[Apps|Apps]]
   * [[Navigation|Navigation]]
   * [[Personal Organizer|Bar]]
-  * [[Home|Go to Dashboard]]
+  * [[go back|Go to Dashboard]]
 * Suche
   * [[Global Search|Search]]
   * [[Local Search|Local Search]]
