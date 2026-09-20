@@ -1,1 +1,3 @@
-Generally speaking, we believe that once the application has been uploaded to GitHub, it is largely free of errors. Of course, you may occasionally find errors or encounter one while using the application. However, we make every effort to work as error-free as possible and to thoroughly test the application. 
+Generally speaking, we believe that once the application has been uploaded to GitHub, it is largely free of errors. Of course, you may occasionally find errors or encounter one while using the application. However, we make every effort to work as error-free as possible and to thoroughly test the application.
+
+This means that you can use the application itself. However, you should not assume that the application is completely comprehensive in terms of content, functionality, and security. At this time, we recommend using the application for internal testing only.
