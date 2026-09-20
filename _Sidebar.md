@@ -24,3 +24,4 @@
 * Lists
   * [[Images|Images]]
   * [[Calendar|Calendar]]
+  * [[Video|Video]]
