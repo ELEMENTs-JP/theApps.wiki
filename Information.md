@@ -1,0 +1,1 @@
+Generally speaking, we believe that once the application has been uploaded to GitHub, it is largely free of errors. Of course, you may occasionally find errors or encounter one while using the application. However, we make every effort to work as error-free as possible and to thoroughly test the application. 
