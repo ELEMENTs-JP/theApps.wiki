@@ -1,6 +1,7 @@
-You can view your personal calendar (personalized view) in a monthly, weekly, or daily view.
+You can view your personal calendar (personalized view) in a monthly, weekly, or daily view. We hope we'll have the opportunity to expand the calendar as much as it is available in various other great apps.
 
 # Month View
+The monthly view displays the current month. You can navigate forward and backward through the months. Click the + button next to a date to create a new appointment.
 <img width="1412" alt="image" src="https://github.com/user-attachments/assets/853868e1-ee3a-484b-b444-9e41dc00fbd0" />
 
 # Week View
