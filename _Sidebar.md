@@ -1,5 +1,6 @@
 * [[Home]]
 * Installation
+  * [[Information|Information]]
   * [[Installation|Installation]]
   * [[Setup|Setup]]
 * Apps
