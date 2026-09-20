@@ -16,3 +16,6 @@
 * Boards
   * [[Priorization|Priorization]]
   * [[Business Model Canvas|Business Model Canvas]]
+* Lists
+  * [[Images|Images]]
+  * [[Calendar|Calendar]]
