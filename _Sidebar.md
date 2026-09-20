@@ -5,5 +5,5 @@
 * Apps
   * [[Apps|Apps]]
 * Suche
-  * [[Search|Global Search]]
+  * [[Global Search|Search]]
   * [[Local Search|Local Search]]
