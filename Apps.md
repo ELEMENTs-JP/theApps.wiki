@@ -9,3 +9,8 @@ You can enable predefined apps through the settings. Predefined apps are based o
 You can then define applications yourself using the built-in “Farm” app. An application currently consists of the application itself, ItemTypes (content types), fields, pages, and boards.
 
 <img width="1651" alt="image" src="https://github.com/user-attachments/assets/78acde9b-db36-4704-b946-d48eff9c6364" />
+
+A “custom app” that you create yourself essentially consists of the app itself, which has various properties. These properties include ItemTypes, which in turn contain columns (of various types). An app can also contain pages and boards.
+
+<img width="1407" height="994" alt="image" src="https://github.com/user-attachments/assets/4c4f0bb3-fe9c-42a9-9827-0428476e3e9a" />
+
