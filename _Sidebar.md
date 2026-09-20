@@ -13,3 +13,6 @@
 * Editing Data Records  
   * [[Editing Item|Editing Item]]
   * [[Linking Data|Linking Data]]
+* Boards
+  * [[Priorization|Priorization]]
+  * [[Business Model Canvas|Business Model Canvas]]
