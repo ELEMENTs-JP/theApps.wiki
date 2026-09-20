@@ -1,7 +1,7 @@
 * [[Home]]
 * Installation
-  * [[Thema A|Seite-A]]
-  * [[Thema B|Seite-B]]
+  * [[Installation|Installation]]
+  * [[Setup|Setup]]
 * Kategorie 2
   * [[Unterkategorie 2.1]]
     * [[Detailseite|Seite-C]]
