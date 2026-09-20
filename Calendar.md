@@ -2,9 +2,12 @@ You can view your personal calendar (personalized view) in a monthly, weekly, or
 
 # Month View
 The monthly view displays the current month. You can navigate forward and backward through the months. Click the + button next to a date to create a new appointment.
+
 <img width="1412" alt="image" src="https://github.com/user-attachments/assets/853868e1-ee3a-484b-b444-9e41dc00fbd0" />
 
 # Week View
+The weekly view always starts with the current week. Hopefully, in the future, it will be possible to specify the day on which a week begins.
+
 <img width="1407" alt="image" src="https://github.com/user-attachments/assets/18dbb72e-27ab-4593-a1fc-2289ac5806a0" />
 
 # Day View
