@@ -4,6 +4,8 @@
   * [[Setup|Setup]]
 * Apps
   * [[Apps|Apps]]
+  * [[Navigation|Navigation]]
+  * [[Personal Bar|Bar]]
 * Suche
   * [[Global Search|Search]]
   * [[Local Search|Local Search]]
