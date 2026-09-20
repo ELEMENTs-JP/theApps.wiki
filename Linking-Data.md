@@ -8,5 +8,5 @@ Using the Connect dialog, you can search for any records, select them, and then 
 
 You can also remove a linked data record by clicking the “Disconnect” icon. The data record is not deleted but rather “disconnected.”
 
-<img width="1688" height="1227" alt="image" src="https://github.com/user-attachments/assets/3cdbdf82-31d1-4073-9235-a7802f177443" />
+<img width="1688" alt="image" src="https://github.com/user-attachments/assets/3cdbdf82-31d1-4073-9235-a7802f177443" />
 
