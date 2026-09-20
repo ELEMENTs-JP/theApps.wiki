@@ -4,7 +4,7 @@ Navigation is a particularly important feature of the app. You can customize the
 
 You can now use the settings to change the list of displayed apps to a pop-up. After that, the app list in the main navigation on the left will be hidden behind a pop-up.
 
-<img width="1407" height="994" alt="image" src="https://github.com/user-attachments/assets/9678d291-842a-4590-a9c7-80a5ada6e59d" />
+<img width="1407" alt="image" src="https://github.com/user-attachments/assets/9678d291-842a-4590-a9c7-80a5ada6e59d" />
 
 To select an app, simply open the App Selector and choose an app. It works just like the regular navigation list.
 
