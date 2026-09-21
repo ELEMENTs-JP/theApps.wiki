@@ -21,6 +21,7 @@
 * Boards
   * [[Priorization|Priorization]]
   * [[Business Model Canvas|Business Model Canvas]]
+  * [[SWOT|SWOT Matrix]]
 * Lists
   * [[Images|Images]]
   * [[Calendar|Calendar]]
