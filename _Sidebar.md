@@ -18,6 +18,7 @@
 * Editing Data Records  
   * [[Editing Item|Editing Item]]
   * [[Linking Data|Linking Data]]
+  * [[Progress|TimeBasedProgress]]
 * Boards
   * [[Priorization|Priorization]]
   * [[Business Model Canvas|Business Model Canvas]]
