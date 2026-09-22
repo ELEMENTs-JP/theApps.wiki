@@ -11,6 +11,7 @@
 * Suche
   * [[Global Search|Search]]
   * [[Local Search|Local Search]]
+  * [[Find Items|the FINDits]]
 * Create Data Records
   * [[Global Add|Global Add]]
   * [[Item Add|Add]]
