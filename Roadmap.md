@@ -5,6 +5,7 @@ Overview of the completion status of each feature
 
 | Feature | Status | % | ... |
 | :--- | :--- | ---: | ---: |
+| FINDits | MVP | 90% | in dev |
 | Global Search | MVP | 100 % | done |
 | Local Search | MVP | 100 % | done |
 | Related Search | MVP | 100 % | done |
