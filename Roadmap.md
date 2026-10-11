@@ -34,6 +34,11 @@ Separate overview of the list types within the apps
 | Related List | MVP | 70 % | in dev, it works |
 | Calendar | MVP | 70 % | in dev, it works |
 | Hierarchy | MVP | 70 % | in dev, it works |
+| Files | MVP | 70 % | in dev, it works |
+| Images | MVP | 70 % | in dev, it works |
+| Audio | MVP | 70 % | in dev, it works |
+| Video | MVP | 70 % | in dev, it works |
+| Documents | MVP | 0 % | in plan |
 
 Separate overview of the boards within the apps
 
