@@ -3,11 +3,11 @@ The roadmap shows not only what is planned, but also the current release schedul
 # Features
 Overview of the completion status of each feature
 
-| Feature | Status | % |
-| :--- | :--- | ---: |
-| Global Search | MVP | 100 % |
-| Local Search | MVP | 100 % |
-| Related Search | MVP | 0 % |
+| Feature | Status | % | ... |
+| :--- | :--- | ---: | ---: |
+| Global Search | MVP | 100 % | done |
+| Local Search | MVP | 100 % | done |
+| Related Search | MVP | 0 % | concept |
 
 ## Roadmap
 We are working on creating the roadmap and the corresponding releases
