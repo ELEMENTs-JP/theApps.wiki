@@ -29,6 +29,7 @@
 * Lists
   * [[Lists|List]]
   * [[Calendar|Calendar]]
+  * [[Files|Files]]
   * [[Images|Images]]
   * [[Video|Video]]
   * [[Audio|Audio]]
