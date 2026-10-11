@@ -54,3 +54,4 @@ We are working on creating the roadmap and the corresponding releases
 It is more of a list of recent changes and updates.
 
 
+As a general rule, we do not release or commit any features to GitHub that have not been tested and are not fully functional. This means that, in principle, you will receive a fully functional environment; however, in exceptional cases, it may contain a technical error.
