@@ -9,6 +9,13 @@ Overview of the completion status of each feature
 | Global Search | MVP | 100 % | done |
 | Local Search | MVP | 100 % | done |
 | Related Search | MVP | 100 % | done |
+| Home | MVP | 20 % | in dev |
+| App | MVP | 20 % | in dev |
+
+| Drag Drop Boards | Status | % | ... |
+| :--- | :--- | ---: | ---: |
+| Kanban | MVP | 70 % | in dev |
+| Backlog | MVP | 70 % | in dev |
 
 
 ## Roadmap
