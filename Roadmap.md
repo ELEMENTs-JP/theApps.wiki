@@ -16,24 +16,24 @@ Separate overview of the boards within the apps
 
 | Drag Drop Boards | Status | % | ... |
 | :--- | :--- | ---: | ---: |
-| Kanban | MVP | 70 % | in dev |
-| Backlog | MVP | 70 % | in dev |
-| Business Model Canvas | MVP | 70 % | in dev |
-| Ansoff Strategy Board | MVP | 70 % | in dev |
-| Business Case Backlog | MVP | 70 % | in dev |
-| SWOT | MVP | 70 % | in dev |
-| PESTEL | MVP | 70 % | in dev |
-| Balanced Scorecard | MVP | 70 % | in dev |
-| MOSCOW Priorization | MVP | 70 % | in dev |
-| Idea Funnel | MVP | 70 % | in dev |
-| Bug Tracking | MVP | 70 % | in dev |
-| Incident Tracking | MVP | 70 % | in dev |
-| Task Priorities | MVP | 70 % | in dev |
-| Task Status | MVP | 70 % | in dev |
-| Risk Matrix | MVP | 70 % | in dev |
-| Change Management | MVP | 70 % | in dev |
-| (Brand) Positioning | MVP | 70 % | in dev |
-| Priorization | MVP | 70 % | in dev |
+| Kanban | MVP | 70 % | in dev, it works |
+| Backlog | MVP | 70 % | in dev, it works |
+| Business Model Canvas | MVP | 70 % | in dev, it works |
+| Ansoff Strategy Board | MVP | 70 % | in dev, it works |
+| Business Case Backlog | MVP | 70 % | in dev, it works |
+| SWOT | MVP | 70 % | in dev, it works |
+| PESTEL | MVP | 70 % | in dev, it works |
+| Balanced Scorecard | MVP | 70 % | in dev, it works |
+| MOSCOW Priorization | MVP | 70 % | in dev, it works |
+| Idea Funnel | MVP | 70 % | in dev, it works |
+| Bug Tracking | MVP | 70 % | in dev, it works |
+| Incident Tracking | MVP | 70 % | in dev, it works |
+| Task Priorities | MVP | 70 % | in dev, it works |
+| Task Status | MVP | 70 % | in dev, it works |
+| Risk Matrix | MVP | 70 % | in dev, it works |
+| Change Management | MVP | 70 % | in dev, it works |
+| (Brand) Positioning | MVP | 70 % | in dev, it works |
+| Priorization | MVP | 70 % | in dev, it works |
 
 ## Roadmap
 We are working on creating the roadmap and the corresponding releases
