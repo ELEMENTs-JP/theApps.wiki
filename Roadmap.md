@@ -14,6 +14,15 @@ Overview of the completion status of each feature
 | Home | MVP | 20 % | in dev |
 | App | MVP | 20 % | in dev |
 
+Separate overview of the list types within the apps
+
+| List Types | Status | % | ... |
+| :--- | :--- | ---: | ---: |
+| Table | MVP | 70 % | in dev, it works |
+| Related List | MVP | 70 % | in dev, it works |
+| Calendar | MVP | 70 % | in dev, it works |
+| Hierarchy | MVP | 70 % | in dev, it works |
+
 Separate overview of the boards within the apps
 
 | Drag Drop Boards | Status | % | ... |
