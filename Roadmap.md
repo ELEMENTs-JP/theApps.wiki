@@ -1,0 +1,1 @@
+The roadmap shows not only what is planned, but also the current release schedule and the status of the included features.
