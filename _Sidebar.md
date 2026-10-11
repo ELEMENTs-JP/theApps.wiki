@@ -1,4 +1,6 @@
 * [[Home]]
+* Roadmap
+  * [[Roadmap|Roadmap]]
 * Installation
   * [[Information|Information]]
   * [[Installation|Installation]]
@@ -29,5 +31,3 @@
   * [[Calendar|Calendar]]
   * [[Video|Video]]
   * [[Lists|List]]
-* Roadmap
-  * [[Roadmap|Roadmap]]
