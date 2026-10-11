@@ -1,6 +1,8 @@
 The roadmap shows not only what is planned, but also the current release schedule and the status of the included features.
 
 # Features
+In general, it should be noted that for all features, boards, and functionalities, we are currently still referring to a so-called MVP implementation. This means that the status values listed below indicate that it is an MVP feature.
+
 Overview of the completion status of each feature
 
 | Feature | Status | % | ... |
