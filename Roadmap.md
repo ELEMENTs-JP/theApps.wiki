@@ -3,7 +3,7 @@ The roadmap shows not only what is planned, but also the current release schedul
 # Features
 Overview of the completion status of each feature
 
-| Feature | Status | Fortschritt |
+| Feature | Status | % |
 | :--- | :--- | ---: |
 | Global Search | MVP | 100 % |
 | Local Search | MVP | 100 % |
@@ -12,6 +12,6 @@ Overview of the completion status of each feature
 ## Roadmap
 We are working on creating the roadmap and the corresponding releases
 
-### Change History / Release Notes
+## Change History / Release Notes
 It is more of a list of recent changes and updates.
 
