@@ -3,6 +3,7 @@ Integrated apps are integral parts of the overall application that you can enabl
 The following apps are being considered.
 
 # List of Apps
+Long-term, business-building applications
 - the Business MODELer (Development of Business Models)
 - the STRATEGYzer (Development of Strategies)
 - the Business DEVELOPer (Business Case Development)
