@@ -4,3 +4,5 @@ The following apps are being considered.
 
 # List of Apps
 - the Business MODELer (Development of Business Models)
+- the STRATEGYzer (Development of Strategies)
+- the Business DEVELOPer (Business Case Development)
