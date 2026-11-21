@@ -10,8 +10,8 @@
   * [[Navigation|Navigation]]
   * [[Personal Organizer|Bar]]
   * [[go back|Go to Dashboard]]
-* Integrated Apps
-  * [[Integrated Apps|Integrated Apps]]
+* Predefined Apps
+  * [[Predefined Apps|Predefined Apps]]
 * Suche
   * [[Global Search|Search]]
   * [[Local Search|Local Search]]
