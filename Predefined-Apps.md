@@ -8,7 +8,7 @@ Long-term, business-building applications
 - the STRATEGYzer (Development of Strategies)
 - the Business DEVELOPer (Business Case Development)
 
-Applications designed for and usable on a medium-term (annual) basis that support business operations (and provide a framework)
+Applications designed for and usable on a medium-term (annual) basis that support business operations
 - the OKRler (Okr Management)
 - the BUDGETer (Budget Agreements and Monitoring)
 - the RISKler (Application for Defining Risks and Mitigation Measures)
