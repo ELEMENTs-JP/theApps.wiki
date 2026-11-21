@@ -1,5 +1,9 @@
 You can view your personal calendar (personalized view) in a monthly, weekly, or daily view. We hope we'll have the opportunity to expand the calendar as much as it is available in various other great apps.
 
+# Planner View
+The Planner view displays the entire year. It provides an overview of all appointments for the year.
+<img width="2197" alt="image" src="https://github.com/user-attachments/assets/05bcdc5a-50cf-4c63-a432-b66d12916647" />
+
 # Month View
 The monthly view displays the current month. You can navigate forward and backward through the months. Click the + button next to a date to create a new appointment.
 
