@@ -7,6 +7,8 @@ You can enable predefined apps through the settings. Predefined apps are based o
 
 Below is a current list of the predefined apps that are currently in development:
 - [[the OKRler (App)|OKR]]
+- [[the PRODUCTler (App)|PRODUCTler]]
+- [[the PEOPLE (App)|PEOPLE]]
 
 
 
