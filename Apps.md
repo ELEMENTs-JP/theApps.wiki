@@ -3,9 +3,12 @@ With “theApps,” you can activate predefined apps (e.g., Business Model, Proj
 # Predefined Apps
 You can enable predefined apps through the settings. Predefined apps are based on the app’s name. For example, if you have an app with the same name, the predefined app will overwrite the app you created yourself. Please send us feedback and suggest how you’d like it to work. Another consideration is, for example, deleting a predefined app. There are certainly better solutions. But we’re currently developing according to minimalist principles so we can deliver an excellent app as quickly as possible.
 
+<img width="1652" alt="image" src="https://github.com/user-attachments/assets/7dc4018c-2a6b-4dc2-852c-58738bfc3937" />
+
+Below is a current list of the predefined apps that are currently in development:
 - [[the OKRler (App)|OKR]]
 
-<img width="1652" alt="image" src="https://github.com/user-attachments/assets/7dc4018c-2a6b-4dc2-852c-58738bfc3937" />
+
 
 # Custom Apps
 You can then define applications yourself using the built-in “Farm” app. An application currently consists of the application itself, ItemTypes (content types), fields, pages, and boards.
