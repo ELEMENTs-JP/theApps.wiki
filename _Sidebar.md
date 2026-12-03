@@ -7,7 +7,7 @@
   * [[Setup|Setup]]
 * Apps
   * [[Apps|Apps]]
-  ** [[OKR|OKR]]
+  * [[[OKR|OKR]]]
   * [[Navigation|Navigation]]
   * [[Personal Organizer|Bar]]
   * [[go back|Go to Dashboard]]
