@@ -1,5 +1,7 @@
 With “theApps,” you can activate predefined apps (e.g., Business Model, Project Management, Product Management, etc.) or create your own apps using the Designer.
 
+- OKR App [[OKR|OKR]]
+
 # Predefined Apps
 You can enable predefined apps through the settings. Predefined apps are based on the app’s name. For example, if you have an app with the same name, the predefined app will overwrite the app you created yourself. Please send us feedback and suggest how you’d like it to work. Another consideration is, for example, deleting a predefined app. There are certainly better solutions. But we’re currently developing according to minimalist principles so we can deliver an excellent app as quickly as possible.
 
