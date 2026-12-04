@@ -12,6 +12,9 @@
   * [[go back|Go to Dashboard]]
 * Predefined Apps
   * [[Predefined Apps|Predefined Apps]]
+  * [[the OKRler (App)|OKR]]
+  * [[the PRODUCTler (App)|PRODUCTler]]
+  * [[the PEOPLE (App)|PEOPLE]]
 * Suche
   * [[Global Search|Search]]
   * [[Local Search|Local Search]]
