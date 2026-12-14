@@ -15,7 +15,7 @@
   * [[the OKRler (App)|OKR]]
   * [[the PRODUCTler (App)|PRODUCTler]]
   * [[the PEOPLE (App)|PEOPLE]]
-  * [[the News Portal|NewsPortal]]
+  * [[the News Portal|the News Portal]]
 * Suche
   * [[Global Search|Search]]
   * [[Local Search|Local Search]]
